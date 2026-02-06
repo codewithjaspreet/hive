@@ -1033,6 +1033,8 @@ def _interactive_multi(agents_dir: Path) -> int:
     """Interactive multi-agent mode with orchestrator."""
     from framework.runner import AgentOrchestrator
 
+import utils.transport
+import utils.session
     if not agents_dir.exists():
         print(f"Directory not found: {agents_dir}", file=sys.stderr)
         return 1
